@@ -1,3 +1,6 @@
+Generating response...
+</think>
+
 # Houdini Skills (Share Edition)
 
 A collection of [Claude Code](https://claude.ai/claude-code) skills for SideFX Houdini — capturing hard-won production knowledge from real exploration sessions. Each skill is a self-contained reference that Claude can load as context for domain-specific Houdini work.
@@ -51,7 +54,7 @@ A collection of [Claude Code](https://claude.ai/claude-code) skills for SideFX H
 
 ```sh
 # Clone wherever you keep your tools
-git clone <this-repo-url> ~/Projects/houdini-skills
+git clone https://github.com/zhangxiao6776/houdini-skills-for-share.git ~/Projects/houdini-skills
 
 # Symlink active skills into Claude Code commands
 ln -sf ~/Projects/houdini-skills/opencl/houdini_opencl_skill.md ~/.claude/commands/houdini_opencl_skill.md
